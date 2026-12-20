@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 810" role="img" aria-labelledby="t d">
+<title id="t">Mobi Craft gaming-inspired original illustration</title><desc id="d">Floating arcade tablet showing a stylized road, mountains, and luminous geometric controls</desc>
+<defs>
+  <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30324C"/><stop offset="1" stop-color="#111929"/></linearGradient>
+  <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#444762"/><stop offset=".55" stop-color="#1C2636"/><stop offset="1" stop-color="#0B1120"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8AEFFB"/><stop offset=".52" stop-color="#B7C3FF"/><stop offset="1" stop-color="#D2BEFF"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4A556C"/><stop offset="1" stop-color="#151F30"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3FF92"/><stop offset="1" stop-color="#70E7C2"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D3B5FF"/><stop offset="1" stop-color="#7963E3"/></linearGradient>
+  <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFCC82"/><stop offset="1" stop-color="#FF857A"/></linearGradient>
+  <filter id="shadow" x="-70%" y="-70%" width="240%" height="240%"><feDropShadow dx="4" dy="32" stdDeviation="27" flood-color="#060D17" flood-opacity=".55"/></filter>
+  <clipPath id="clipScreen"><rect x="174" y="160" width="579" height="414" rx="26"/></clipPath>
+</defs>
+<g opacity=".5"><circle cx="420" cy="410" r="350" fill="#A997FF" opacity=".07"/><circle cx="420" cy="410" r="275" fill="none" stroke="#B4A2FF" stroke-opacity=".14" stroke-width="2"/><circle cx="420" cy="410" r="190" fill="none" stroke="#A6FFDB" stroke-opacity=".12" stroke-width="2"/></g>
+<g transform="rotate(-8 465 404)" filter="url(#shadow)">
+ <rect x="116" y="111" width="700" height="530" rx="74" fill="url(#frame)" stroke="#737892" stroke-opacity=".5" stroke-width="6"/>
+ <rect x="145" y="140" width="642" height="471" rx="48" fill="#0E1627" stroke="#65748C" stroke-opacity=".6" stroke-width="3"/>
+ <g clip-path="url(#clipScreen)">
+ <rect x="174" y="160" width="579" height="414" fill="url(#sky)"/>
+ <circle cx="628" cy="258" r="66" fill="#FFF2B7" opacity=".89"/>
+ <path d="M174 398 L286 266 L371 368 L465 237 L605 404 L753 307 V574 H174Z" fill="#8D8DD4"/>
+ <path d="M174 438 L291 342 L402 418 L511 314 L626 398 L753 364 V574 H174Z" fill="#5C85B2"/>
+ <path d="M174 492 L294 408 L398 471 L531 393 L655 465 L753 427 V574 H174Z" fill="#3F8A95"/>
+ <path d="M174 519 L753 470 V574 H174Z" fill="#61B3A4"/>
+ <path d="M392 574 L510 574 L486 465 L420 465Z" fill="url(#road)"/>
+ <path d="M434 488 L442 505 M444 529 L450 556" stroke="#FFEC9A" stroke-width="5" stroke-linecap="round"/>
+ <path d="M174 515 L356 492 L324 574 H174Z" fill="#81DC9B"/>
+ <path d="M575 502 L753 471 V574 H601Z" fill="#95DA93"/>
+ <g stroke="#D4F8C0" stroke-width="6" stroke-linecap="round"><path d="M259 490 l0 -50"/><path d="M635 464 l0 -52"/><path d="M704 460 l0 -67"/></g>
+ <g fill="#2C6E6C"><path d="M228 464 l31 -80 l31 80Z"/><path d="M609 436 l27 -65 l27 65Z"/><path d="M669 427 l35 -84 l35 84Z"/></g>
+ <g transform="translate(450 471)"><ellipse cy="14" rx="61" ry="20" fill="#172035" opacity=".23"/><path d="M-57 0 L-41 -23 Q-12 -35 21 -26 L52 -10 L60 10 L-60 10Z" fill="#FE9F74" stroke="#FBE2C1" stroke-width="3"/><path d="M-29 -25 L-13 -45 L24 -45 L44 -13Z" fill="#FDC590"/><path d="M-15 -39 H19 L35 -17 H-30Z" fill="#25354B"/><circle cx="-38" cy="12" r="12" fill="#1E273B" stroke="#AFC5D4" stroke-width="5"/><circle cx="35" cy="12" r="12" fill="#1E273B" stroke="#AFC5D4" stroke-width="5"/></g>
+ </g>
+ <rect x="174" y="160" width="579" height="414" rx="26" fill="none" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="3"/>
+ <path d="M160 633 H760" stroke="#FFFFFF" stroke-opacity=".14" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="467" cy="592" r="6" fill="#A4FFCE"/><circle cx="492" cy="592" r="6" fill="#54647D"/><circle cx="517" cy="592" r="6" fill="#54647D"/>
+</g>
+<g transform="rotate(13 163 215)" filter="url(#shadow)"><rect x="50" y="116" width="203" height="205" rx="35" fill="url(#violet)" stroke="#DFD4FF" stroke-width="3"/><path d="M100 210 H194 M147 163 V257" stroke="#241D53" stroke-width="22" stroke-linecap="round"/><circle cx="213" cy="160" r="12" fill="#FBDE8A"/></g>
+<g transform="rotate(18 745 655)" filter="url(#shadow)"><rect x="676" y="559" width="183" height="170" rx="42" fill="url(#mint)" stroke="#ECFFCF" stroke-width="5"/><path d="M739 602 L811 642 L739 681Z" fill="#23384A"/><circle cx="818" cy="597" r="11" fill="#FFFFFF" opacity=".8"/></g>
+<g filter="url(#shadow)" transform="rotate(-14 792 172)"><rect x="748" y="123" width="88" height="88" rx="23" fill="url(#coral)"/><path d="M794 145 L810 181 L769 170Z" fill="#FFF4DA"/></g>
+<g fill="#DAFF96"><circle cx="100" cy="494" r="7"/><circle cx="808" cy="327" r="5"/><circle cx="325" cy="90" r="5"/></g>
+<g fill="none" stroke="#DAFF96" stroke-width="4" stroke-linecap="round"><path d="M78 581 h38 m-19 -19 v38"/><path d="M777 47 h38 m-19 -19 v38"/></g>
+</svg>
